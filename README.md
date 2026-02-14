@@ -1,10 +1,34 @@
-## Raw Data Model
 
-This project uses an immutable, append-only `raw_transactions` table as the single source of truth.
-All reporting, analytics, and data science datasets are derived from this table via scheduled transformations.
+# Revolut-Style Transaction Data Pipeline
 
+A production-inspired fintech data pipeline that ingests raw transaction events, transforms them into analytics-ready datasets, and validates data integrity using automated testing.
 
-## Event Streaming
+This project simulates how a modern financial platform (like Revolut) processes real-time financial transactions and prepares them for reporting, analytics, and data science.
 
-In production, transaction events would be streamed via Kafka.
-For local development, this project simulates a Kafka topic using an append-only event log to preserve event-driven semantics without infrastructure overhead.
+---
+
+## 🚀 Project Overview
+
+This pipeline demonstrates:
+
+- Event-driven ingestion
+- Raw transaction storage
+- Aggregated analytics layer
+- Feature engineering for data science
+- Automated data validation (pytest)
+- Structured logging
+- Production-style modular design
+
+The goal is to replicate core components of a fintech data platform using:
+
+- Python 3
+- PostgreSQL
+- SQL (Materialized Views)
+- Pytest (TDD)
+- Logging & observability
+- Airflow-ready architecture
+
+---
+
+## 🏗 Architecture
+

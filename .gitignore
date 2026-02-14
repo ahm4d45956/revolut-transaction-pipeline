@@ -1,13 +1,16 @@
-# Python
+# Virtual Environment
+.venv/
+
+# Python Cache
 __pycache__/
 *.pyc
 
-# Virtual environments
-.venv/
-env/
-
-# Databases
-*.db
-
 # Environment variables
 .env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
